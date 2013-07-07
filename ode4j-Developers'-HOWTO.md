@@ -1,4 +1,4 @@
-### How to import Eclipse as a ode4j developer
+### How to import Eclipse as an ode4j developer
 (Tested with Eclipse 4.3/Kepler on Linux)
 
 1) Install m2e (maven) plug-in for Eclipse from the Eclipse plug-in site
