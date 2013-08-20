@@ -38,7 +38,12 @@ Go to your local git folder, such as: `~git/ode4j`
 Go to your local git folder, such as: `~git/ode4j`
 
 `mvn release:clean`
+
 `mvn release:prepare`
+
+`mvn release:perform`
+
+
 
 ### Troubleshooting
 `[ERROR] Failed to execute goal org.apache.maven.plugins:maven-release-plugin:2.1:prepare (default-cli) on project parent: You don't have a SNAPSHOT project in the reactor projects list. -> [Help 1]`
