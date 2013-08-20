@@ -46,7 +46,7 @@ Go to your local git folder, such as: `~git/ode4j`
 
 
 ### Troubleshooting
-`[ERROR] Failed to execute goal org.apache.maven.plugins:maven-release-plugin:2.1:prepare (default-cli) on project parent: You don't have a SNAPSHOT project in the reactor projects list. -> [Help 1]`
+**[ERROR] Failed to execute goal org.apache.maven.plugins:maven-release-plugin:2.1:prepare (default-cli) on project parent: You don't have a SNAPSHOT project in the reactor projects list. -> [Help 1]**
 
 To fix, go to `~git/ode4j` and type:
 
