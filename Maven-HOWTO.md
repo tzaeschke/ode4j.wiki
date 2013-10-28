@@ -21,7 +21,7 @@ If you also want the tests, demos or C-style wrapper, you get the complete proje
 </dependency>
 ```
 This parent artifact contains the following sub-artifacts:
-* core: The physics core.
+* core: The physics engine core.
 * demo: The demos.
 * core-cpp: A C-style wrapper around the core. This resembles the API of the original ODE library. This can be useful when migrating code from C\C++ to java.
 * demo-cpp: Same as demos, but based on the core-cpp API. This also includes the JUnit tests.
