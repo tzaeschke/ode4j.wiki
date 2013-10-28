@@ -1,5 +1,3 @@
-Release HOWTO (internal)
-
 ### How to deploy a snapshot
 Go to your local git folder, such as: `~git/ode4j`
 
