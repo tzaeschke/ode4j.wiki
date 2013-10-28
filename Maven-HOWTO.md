@@ -24,6 +24,6 @@ This parent artifact contains the following sub-artifacts:
 * core: The physics core.
 * demo: The demos.
 * core-cpp: A C-style wrapper around the core. This resembles the API of the original ODE library. This can be useful when migrating code from C\C++ to java.
-* demo-cpp: Same as demos, but based on the core-cpp API.
+* demo-cpp: Same as demos, but based on the core-cpp API. This also includes the JUnit tests.
 
 Note that the demos have dependencies on lwjgl and junit.
