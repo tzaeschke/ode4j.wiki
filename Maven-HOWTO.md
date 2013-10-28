@@ -2,7 +2,7 @@
 
 ode4j consistes of several maven artifacts.
 
-The core artifacts contains the complete physics engine:
+The core artifact contains the complete physics engine:
 ``` 
 <dependency>
     <groupId>org.ode4j</groupId>
