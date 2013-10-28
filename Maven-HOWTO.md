@@ -27,3 +27,5 @@ This parent artifact contains the following sub-artifacts:
 * demo-cpp: Same as demos, but based on the core-cpp API. This also includes the JUnit tests.
 
 Note that the demos have dependencies on lwjgl and junit. If you want to use the demos, you need to set up the [mavennatives plugin](http://code.google.com/p/mavennatives/).
+
+The maven repo is hosted [here](https://oss.sonatype.org/index.html#nexus-search;quick~ode4j).
