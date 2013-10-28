@@ -12,6 +12,7 @@ The core artifact contains the complete physics engine:
 ```
 
 If you also want the tests, demos or C-style wrapper, you get the complete project with:
+**WARNING - THIS GUIDE IS INCOMPLETE**
 
 ```
 <dependency>
