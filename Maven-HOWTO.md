@@ -11,9 +11,9 @@ The core artifact contains the complete physics engine:
 </dependency>
 ```
 
-If you also want the tests, demos or C-style wrapper, you get the complete project with:
-**WARNING - THIS GUIDE IS INCOMPLETE**
+**WARNING - THIS FOLLOWING GUIDE IS INCOMPLETE**
 
+If you also want the tests, demos or C-style wrapper, you get the complete project with:
 ```
 <dependency>
     <groupId>org.ode4j</groupId>
