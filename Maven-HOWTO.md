@@ -11,7 +11,7 @@ The core artifacts contains the complete physics engine:
 </dependency>
 ```
 
-If you also want the tests, demos or C/C++-style wrapper, you get the complete prpject with:
+If you also want the tests, demos or C-style wrapper, you get the complete project with:
 
 ```
 <dependency>
@@ -20,4 +20,10 @@ If you also want the tests, demos or C/C++-style wrapper, you get the complete p
     <version>0.2.6</version>
 </dependency>
 ```
+This parent artifact contains the following sub-artifacts:
+* core: The physics core.
+* demo: The demos.
+* core-cpp: A C-style wrapper around the core. This resembles the API of the original ODE library. This can be useful when migrating code from C\C++ to java.
+* demo-cpp: Same as demos, but based on the core-cpp API.
 
+Note that the demos have dependencies on lwjgl and junit.
