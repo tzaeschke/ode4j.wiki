@@ -1,0 +1,11 @@
+Get the latest ode4j: https://github.com/tzaeschke/ode4j/releases  
+
+You will need both core and demo.  
+
+Get LWJGL from: http://lwjgl.org/download.php  
+
+Assuming you unzipped LWJGL into the same directory that contains ode4j's jar's. Run:  
+
+java -cp core-0.2.7.jar:demo-0.2.7.jar:lwjgl-2.9.0/jar/lwjgl.jar:lwjgl-2.9.0/jar/lwjgl_util.jar -Djava.library.path=lwjgl-2.9.0/native/macosx/ org.ode4j.demo.DemoChain2  
+
+Replace macosx with your native OS.  
