@@ -1,3 +1,12 @@
+### Running the demos from your IDE
+
+When running the demos, you need to specify the following VM argument:
+```
+-Djava.library.path=target/natives
+```
+
+### Running demos from command line
+
 Get the latest ode4j: https://github.com/tzaeschke/ode4j/releases  
 
 You will need both core and demo.  
