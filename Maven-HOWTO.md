@@ -29,4 +29,9 @@ This parent artifact contains the following sub-artifacts:
 
 Note that the demos have dependencies on lwjgl and junit. If you want to use the demos, you need to set up the [mavennatives plugin](http://code.google.com/p/mavennatives/).
 
+When running the demos, you need to specify the following VM argument:
+```
+-Djava.library.path=target/natives
+```
+
 The maven repo is hosted [here](https://oss.sonatype.org/index.html#nexus-search;quick~ode4j).
