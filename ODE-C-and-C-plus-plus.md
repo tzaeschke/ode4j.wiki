@@ -8,7 +8,7 @@ ode4j represents ODE as if build with:
 
 `cd build`
 
-`premake4 --with-demos --with-tests --with-gimpact gmake`
+`premake4 --with-demos --with-tests --with-gimpact --with-libccd gmake`
 
 `cd gmake`
 
