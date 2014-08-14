@@ -12,6 +12,6 @@ ode4j represents ODE as if build with:
 
 `cd gmake`
 
-`export LD_LIBRARY_PATH=/home/tille/projects/ode-hg/lib/DebugSingleDLL`
+`export LD_LIBRARY_PATH=../../lib/DebugSingleDLL` (may require absolute path)
 
 `gmake`
