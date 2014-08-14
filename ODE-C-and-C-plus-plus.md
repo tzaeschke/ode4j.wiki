@@ -7,6 +7,11 @@ ode4j represents ODE as if build with:
 ### premake4
 
 `cd build`
+
 `premake4 --with-demos --with-tests --with-gimpact gmake`
+
 `cd gmake`
+
+`export LD_LIBRARY_PATH=/home/tille/projects/ode-hg/lib/DebugSingleDLL`
+
 `gmake`
