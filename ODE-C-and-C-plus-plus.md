@@ -1,5 +1,12 @@
 ode4j represents ODE as if build with:
 
+### configure/make
+
 `./configure --enable-libccd --enable-double-precision --with-tests --with-trimesh=gimpact`
 
+### premake4
+
+`cd build`
 `premake4 --with-demos --with-tests --with-gimpact gmake`
+`cd gmake`
+`gmake`
