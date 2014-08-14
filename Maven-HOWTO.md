@@ -35,3 +35,9 @@ When running the demos, you need to specify the following VM argument:
 ```
 
 The maven repo is hosted [here](https://oss.sonatype.org/index.html#nexus-search;quick~ode4j).
+
+### Troubleshooting
+
+`Exception in thread "main" java.lang.UnsatisfiedLinkError: no lwjgl in java.library.path`
+
+You need to add `-Djava.library.path=target/natives` as VM argument when running a demo
