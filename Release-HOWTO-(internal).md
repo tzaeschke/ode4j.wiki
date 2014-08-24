@@ -1,3 +1,8 @@
+First, switch to Java 6:
+
+`export JAVA_HOME=/usr/lib64/jvm/java-1.6.0-openjdk-1.6.0`
+
+
 ### How to deploy a snapshot
 Go to your local git folder, such as: `~git/ode4j`
 
