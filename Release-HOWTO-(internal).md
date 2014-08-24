@@ -18,7 +18,7 @@ Go to your local git folder, such as: `~git/ode4j`
 
 `mvn release:perform`
 
-Follow 8a [here](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide).
+Follow 8a [here](http://central.sonatype.org/pages/releasing-the-deployment.html).
 
 
 ### Troubleshooting
