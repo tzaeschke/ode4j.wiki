@@ -19,3 +19,12 @@ In order to keep the heightfield data API intact NaN value was chosen to denote 
 
 
 #### Bug fixes
+
+##### Contacts sorting
+
+This is related to Issue #36 in ODE, but has not been fixed there: 
+https://bitbucket.org/odedevs/ode/issue/36/fix-gimpact-contacts-handling
+
+See issue #22 in ode4j.
+
+ode4j contains a flag that allows disableing the fix for compatibility reasons: ```OdeConfig.ENABLE_CONTACT_SORTING```
