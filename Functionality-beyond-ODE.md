@@ -22,9 +22,7 @@ In order to keep the heightfield data API intact NaN value was chosen to denote 
 
 ##### Contacts sorting
 
-This is related to Issue #36 in ODE, but has not been fixed there: 
-https://bitbucket.org/odedevs/ode/issue/36/fix-gimpact-contacts-handling
-
-See [issue #22](https://github.com/tzaeschke/ode4j/issues/22) in ode4j.
+This is related to [issue #36](https://bitbucket.org/odedevs/ode/issue/36/fix-gimpact-contacts-handling) in ODE, but has not been fixed there. 
+See also [issue #22](https://github.com/tzaeschke/ode4j/issues/22) in ode4j.
 
 ode4j provides a flag that allows disabling the fix for compatibility reasons: ```OdeConfig.ENABLE_CONTACT_SORTING```
