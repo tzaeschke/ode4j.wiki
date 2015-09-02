@@ -29,3 +29,9 @@ To fix, go to `~git/ode4j` and type:
 `git fetch origin`
 
 `git reset --hard origin/master`
+
+**[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.1:compile (default-compile) on project core: Compilation failure
+[ERROR] warnings found and -Werror specified
+[ERROR] -> [Help 1]**
+
+Ensure that maven runs with a 1.6 JVM.
