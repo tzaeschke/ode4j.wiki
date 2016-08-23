@@ -14,7 +14,7 @@ Go to your local git folder, such as: `~git/ode4j`
 
 `mvn release:clean`
 
-`mvn release:prepare`
+`mvn release:prepare` (`mvn release:prepare -DdryRun=true`)
 
 `mvn release:perform`
 
