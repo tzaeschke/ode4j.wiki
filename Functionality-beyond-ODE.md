@@ -21,9 +21,9 @@ In order to keep the heightfield data API intact NaN value was chosen to denote 
 
 This is essentially the same as SAP Space but with a crucial improvement: It is possible to specify a mask for marking bodies as 'immobile' (such as houses or walls in a 3D game). These objects are not tested for collision. For large gaming areas this can considerably improve performance because many or even most of the collisions do not need to be calculated even if the objects touch or even intersect.
 
-#### BHV Space
+#### BVH Space
 
-Relese 0.4.0 contains a new BHV Space (ported from the Turbulenz Engine project) that may often scale better than SAPSpace or SAPSpace2, see [here](https://github.com/tzaeschke/ode4j/pull/58).
+Release 0.4.0 contains a new BVH Space (ported from the Turbulenz Engine project) that may often scale better than SAPSpace or SAPSpace2 when handling large numbers of objects, see [here](https://github.com/tzaeschke/ode4j/pull/58).
 
 #### Bug fixes
 
