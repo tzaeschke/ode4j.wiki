@@ -1,6 +1,6 @@
 ### How to set-up maven dependencies
 
-ode4j consistes of several maven artifacts.
+ode4j consists of several maven artifacts.
 
 The core artifact contains the complete physics engine:
 ``` 
