@@ -7,7 +7,7 @@ The core artifact contains the complete physics engine:
 <dependency>
     <groupId>org.ode4j</groupId>
     <artifactId>core</artifactId>
-    <version>0.2.7</version>
+    <version>0.4.0</version>
 </dependency>
 ```
 
@@ -18,7 +18,7 @@ If you also want the tests, demos or C-style wrapper, you get the complete proje
 <dependency>
     <groupId>org.ode4j</groupId>
     <artifactId>demo</artifactId>
-    <version>0.2.7</version>
+    <version>0.4.0</version>
 </dependency>
 ```
 This parent artifact contains the following sub-artifacts:
