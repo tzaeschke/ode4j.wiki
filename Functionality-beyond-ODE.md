@@ -25,11 +25,3 @@ This is essentially the same as SAP Space but with a crucial improvement: It is 
 
 Release 0.4.0 contains a new BVH Space (ported from the Turbulenz Engine project) that may often scale better than SAPSpace or SAPSpace2 when handling large numbers of objects, see [here](https://github.com/tzaeschke/ode4j/pull/58).
 
-#### Bug fixes
-
-##### Contacts sorting
-
-This is related to [issue #36](https://bitbucket.org/odedevs/ode/issue/36/fix-gimpact-contacts-handling) in ODE, but has not been fixed there. 
-See also [issue #22](https://github.com/tzaeschke/ode4j/issues/22) in ode4j.
-
-ode4j provides a flag that allows disabling the fix for compatibility reasons: ```OdeConfig.ENABLE_CONTACT_SORTING```
