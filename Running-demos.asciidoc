@@ -25,7 +25,11 @@ Replace macosx with your native OS.
 
 
 Alternatively, if you have maven installed directly, you can run the following commands from the root directory of the project:
-+mvn install -pl core+
-+mvn install -pl demo+
-+mvn -pl demo exec:java -Dexec.mainClass="MAIN_CLASS_HERE"+
+
+`mvn install -pl core`
+
+`mvn install -pl demo`
+
+`mvn -pl demo exec:java -Dexec.mainClass="MAIN_CLASS_HERE"`
+
 Where "MAIN_CLASS_HERE" is the fully qualified path of the main class, eg "org.ode4j.demo.DemoDHinge"
